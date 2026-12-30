@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.38010.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Error Provider Control In Winforms Csharp", "Error Provider Control In Winforms Csharp\Error Provider Control In Winforms Csharp.csproj", "{98A22502-4D18-455A-B281-F92A68BAF2DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98A22502-4D18-455A-B281-F92A68BAF2DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98A22502-4D18-455A-B281-F92A68BAF2DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98A22502-4D18-455A-B281-F92A68BAF2DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98A22502-4D18-455A-B281-F92A68BAF2DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFADEEC2-4A07-4218-B034-E5D90AF2D6B3}
+	EndGlobalSection
+EndGlobal
